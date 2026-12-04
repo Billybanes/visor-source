@@ -31,6 +31,15 @@
       },
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "6",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/Billybanes/visor-source/releases/download/v1.2.2/Visor-iOS.ipa",
+          "size": 18357394,
+          "localizedDescription": "Bug-fix release after a full code review.\n\n- Fixes in connection, photo and video import, live view, Wi-Fi and the assistant\n- 10 new regression tests (469 tests pass)",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "5",
           "date": "2026-12-04",
