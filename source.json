@@ -1,0 +1,54 @@
+{
+  "name": "Visor",
+  "subtitle": "Ray-Ban Meta glasses client with your own AI",
+  "description": "A third-party client for Ray-Ban Meta smart glasses. Connect, check status, take ownership, and manage your glasses without the official Meta AI app.",
+  "iconURL": "https://raw.githubusercontent.com/Billybanes/visor-source/main/icon.png",
+  "apps": [
+    {
+      "name": "Visor",
+      "bundleIdentifier": "com.willie.visor",
+      "developerName": "Willie Hanes",
+      "subtitle": "Ray-Ban Meta glasses client with your own AI",
+      "localizedDescription": "Connect to your Ray-Ban Meta glasses without the Meta AI app. Answer \"Hey Meta\" with Claude or Apple's on-device AI, a natural on-device voice (Kokoro), reminders, calendar, notes and Pomodoro by voice, photo import over Bluetooth and video import over Wi-Fi.\n\nRequires Ray-Ban Meta glasses and iOS 18.",
+      "iconURL": "https://raw.githubusercontent.com/Billybanes/visor-source/main/icon.png",
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.network.client"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Visor connects to your Ray-Ban Meta glasses over Bluetooth.",
+          "NSLocalNetworkUsageDescription": "Visor connects to your glasses over Wi-Fi to bring photos and videos across.",
+          "NSPhotoLibraryUsageDescription": "Visor saves the photos and videos from your glasses.",
+          "NSSpeechRecognitionUsageDescription": "Visor turns what the glasses hear into text.",
+          "NSMicrophoneUsageDescription": "Visor listens through your glasses' microphone for live translation.",
+          "NSRemindersFullAccessUsageDescription": "Visor adds reminders you ask for.",
+          "NSCalendarsFullAccessUsageDescription": "Visor reads and adds calendar events you ask for.",
+          "NSCameraUsageDescription": "Visor records with this iPhone's camera next to the glasses' camera.",
+          "NSLocationWhenInUseUsageDescription": "Visor adds the city to notes you take."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/Billybanes/visor-source/releases/download/v1.2.0/Visor-iOS.ipa",
+          "size": 18133955,
+          "localizedDescription": "Everything else in the plan. New features are not yet tested on real glasses.\n\n- Live view from the glasses camera, recording, phone camera too, Go live (YouTube/Twitch)\n- Translate mode and a conversation screen\n- Meeting notes with summary and action items\n- Web search for every model (optional Tavily key)\n- On-device AI models (download in Models)\n- Optional wake phrase (off by default)\n- \"What am I looking at\" from Siri / Action Button, touchpad actions\n- More than one pair of glasses\n- Kokoro speaks after the first sentence\n- 25 fixes from two code reviews",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/Billybanes/visor-source/releases/download/v1.1.0/Visor-iOS.ipa",
+          "size": 15007831,
+          "localizedDescription": "The full Visor app, merged with the ownership fix.\n\n- Ownership fix: waits for the glasses to save the key, retries before saying \"not the owner\"\n- Keeps your owner key from 1.0.x\n- Meta tokens built in\n- Claude / Apple AI answers for \"Hey Meta\" and touch-and-hold\n- Kokoro natural voice (download in the app)\n- Reminders, calendar, notes, Pomodoro by voice\n- Gallery: photos over Bluetooth, videos over your Wi-Fi",
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ]
+}
